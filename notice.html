@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Notice — Notice Board</title>
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+
+  <header class="site-header">
+    <div class="wrap header-inner">
+      <a class="brand" href="index.html">
+        <span class="brand-mark" aria-hidden="true">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round">
+            <path d="M6 3h9l4 4v14H6z" />
+            <path d="M15 3v4h4" />
+            <path d="M9 12h7M9 16h5" />
+          </svg>
+        </span>
+        <span class="brand-text">
+          <strong>Notice Board</strong>
+          <span>Government notices, gathered in one place</span>
+        </span>
+      </a>
+    </div>
+  </header>
+
+  <main class="wrap">
+
+    <nav class="crumbs">
+      <a href="index.html">Home</a>
+      <span>/</span>
+      <a id="crumb-category" href="notices.html">Notices</a>
+    </nav>
+
+    <article class="notice-page" id="notice-page">
+      <p class="loading">Loading notice…</p>
+    </article>
+
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap">
+      <p><strong>Notice Board</strong> — a public reading site. No login, no accounts.</p>
+    </div>
+  </footer>
+
+  <script src="js/data.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>
